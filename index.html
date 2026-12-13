@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvoDex | Unlocking Complex Dexterous Manipulation with Self-Evolving Agents</title>
+<meta name="author" content="Jiadong Pan, Juncheng Mu, Boyi Li">
+<meta name="citation_author" content="Jiadong Pan">
+<meta name="citation_author" content="Juncheng Mu">
+<meta name="citation_author" content="Boyi Li">
+<meta name="description" content="Explore EvoDex, a self-evolving agent for dexterous robotic manipulation, through task demonstrations, methods and benchmark results.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="videos.js"></script><script defer src="site.js"></script>
+</head>
+<body id="overview">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M9 13h6m-6 4h6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.5v15L19 12Z"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</svg>
+<header><div class="wrap row">
+<a class="brand" href="#overview"><span class="wordmark"><img src="assets/evodex-ink.png" alt="EvoDex"></span></a>
+<nav><a href="#overview" class="active">Overview</a><a href="#demos">Demos</a><a href="#method">Method</a><a href="#results">Results</a></nav>
+<a class="btn small" target="_blank" rel="noopener" href="EvoDex.pdf">Paper PDF <svg><use href="#out"/></svg></a>
+</div></header>
+<main>
+<div class="hero">
+<img class="hand" src="assets/hero-teal.png" alt="Concept illustration of a robotic hand tossing a teal cube">
+<div class="wrap"><div class="intro">
+<h1><span class="wordmark"><img src="assets/evodex-ink.png" alt="EvoDex"></span></h1>
+<p>Unlocking Complex Dexterous<br>Manipulation with Self-Evolving Agents</p>
+<div class="byline">
+<div class="authors"><span>Jiadong Pan<sup>1</sup></span> <span>Juncheng Mu<sup>2</sup></span> <span>Boyi Li<sup>1</sup></span></div>
+<div class="affiliations"><span><sup>1</sup>The Chinese University of Hong Kong</span> <span><sup>2</sup>Tsinghua University</span></div>
+</div>
+<div class="actions"><a class="btn dark" href="EvoDex.pdf" target="_blank" rel="noopener"><svg><use href="#paper"/></svg>Read paper</a>
+<a class="btn" id="watch-film" href="videos/evodex-overview.mp4" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg>Watch video</a>
+</div>
+</div></div>
+</div>
+<dialog id="film" aria-label="EvoDex project video">
+<form method="dialog"><button autofocus aria-label="Close video">×</button></form>
+<video controls playsinline preload="none" aria-label="EvoDex research overview"></video>
+</dialog>
+<section id="demos"><div class="wrap">
+<div class="row"><h2>Video demos</h2></div><div class="gallery"></div>
+</div></section>
+<section id="method"><div class="wrap">
+<div class="label">Method</div><h2>How EvoDex learns</h2>
+<p class="lead">EvoDex combines task-specific multi-finger contact planning with physics-guided action imagination. It uses execution feedback to pinpoint and correct errors, then accumulates and reuses independently verified skills to continually improve its dexterous manipulation capabilities.</p>
+<div class="steps">
+<article><b>01</b><h3>Self-Evolving Agent Framework</h3><p>We introduce EvoDex, a self-evolving agent framework for complex dexterous manipulation integrating within-task refinement and across-task capability evolution.</p></article>
+<article><b>02</b><h3>Coordinated Multi-Finger Manipulation</h3><p>We develop contact-grounded dexterous reasoning and physics-guided action imagination to facilitate coordinated multi-finger manipulation.</p></article>
+<article><b>03</b><h3>Autonomous Capability Evolution</h3><p>We establish an autonomous capability evolution mechanism that transforms self-diagnosed capability gaps into targeted practice and reusable manipulation skills.</p></article>
+</div>
+<a class="diagram" href="assets/method.png" target="_blank" rel="noopener"><img loading="lazy" src="assets/method.png" alt="EvoDex framework diagram showing action refinement and skill acquisition. Open full size."></a>
+</div></section>
+<section id="results"><div class="wrap">
+<div class="label">Results</div><h2>Benchmark performance</h2>
+<p class="lead">Success rates for EvoDex with two foundation models.</p>
+<div class="legend"><span>GPT-6.1 Sol</span><span>DeepSeek-V4.1-Flash</span></div>
+<div class="charts"></div>
+<div class="real"><div><h3>Real-world trials</h3><p>A Franka arm with a Wuji hand completed <strong>47 of 60 trials (78.3%)</strong> using an external RGB-D camera.</p></div>
+<div class="scores"><div>Apple placement<strong>90%</strong></div><div>Cube stacking<strong>80%</strong></div><div>Bowl stacking<strong>65%</strong></div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap row"><a class="brand" href="#overview"><span class="wordmark"><img src="assets/evodex-ink.png" alt="EvoDex"></span></a><a href="#overview">Back to top ↑</a></div></footer>
+</body></html>
+
+
+
