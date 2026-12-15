@@ -9,6 +9,6 @@ const demos = [
   ["spool-winding", "Spool winding", "0:13"],
   ["chopstick-spinning", "Chopstick spinning", "0:10"],
   ["playing-a-piano-melody", "Playing a piano melody", "0:33"],
-  ["stacking-blocks", "Stacking blocks", "1:26"],
+  ["unfolding-fan", "Opening a fan with both hands", "0:15"],
   ["tower-of-hanoi", "Tower of Hanoi", "0:37"]
 ];
